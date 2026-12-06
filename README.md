@@ -8,7 +8,7 @@
 
 A graduating IT student at CIT-U building reliable developer tools and web apps by day and drawing digital illustrations by night.
 
-Portfolio → [renzymigz.vercel.app](https://renzymigz.vercel.app)
+Portfolio → [renz.is-a.dev](https://renz.is-a.dev/)
 
 <p align="center">
   <img src="assets/focus-strip.png" alt="Focus areas: Frontend and Web, Static Analysis and Dev Tools, Digital Illustration" width="100%" />
