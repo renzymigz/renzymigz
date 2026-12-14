@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="hey i am florence migallos — BSIT @ CIT-University sketchbook banner with taped portraits" width="100%" />
+  <img src="assets/banner.png" alt="hey i am florence migallos — vintage leather-bound sketchbook banner with torn cream paper, ink-blue highlights, and taped polaroids" width="100%" />
 </p>
 
 4th-year BSIT student / Cebu Institute of Technology – University
@@ -8,14 +8,14 @@
 
 A graduating IT student at CIT-U building reliable developer tools and web apps by day and drawing digital illustrations by night.
 
-Portfolio → [renz.is-a.dev](https://renz.is-a.dev/)
+Portfolio → [renzymigz.vercel.app](https://renzymigz.vercel.app)
 
 <p align="center">
-  <img src="assets/focus-strip.png" alt="Focus areas: Frontend and Web, Static Analysis and Dev Tools, Digital Illustration" width="100%" />
+  <img src="assets/focus-strip.png" alt="Sketchbook stationery cards: Frontend and Web, Static Analysis and Dev Tools, Digital Illustration" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/notes-panel.png" alt="Sketchbook notes: BS Information Technology 4th year, Cebu Institute of Technology – University, and Tech Stack" width="100%" />
+  <img src="assets/notes-panel.png" alt="Leather-bound sketchbook notes: BS Information Technology 4th year, Cebu Institute of Technology – University, and Tech Stack" width="100%" />
 </p>
 
 ## 02 / things i've built
@@ -34,5 +34,5 @@ Portfolio → [renz.is-a.dev](https://renz.is-a.dev/)
 - LeetCode → [leetcode.com/u/renzymigz](https://leetcode.com/u/renzymigz/)
 
 <p align="center">
-  <img src="assets/footer.png" alt="keep sketching. keep building. — sketchbook: open" width="100%" />
+  <img src="assets/footer.png" alt="keep sketching. keep building. — sketchbook footer with desk doodle and open tag" width="100%" />
 </p>
