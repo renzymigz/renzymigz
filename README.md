@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="hey i am florence migallos — vintage leather-bound sketchbook banner with torn cream paper, ink-blue highlights, and taped polaroids" width="100%" />
+  <img src="assets/banner.png" alt="hey i am florence migallos.. the goat." width="100%" />
 </p>
 
 4th-year BSIT student / Cebu Institute of Technology – University
